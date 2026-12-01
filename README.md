@@ -8,6 +8,7 @@ Building modern, responsive, and user-friendly web applications.
 
 <div align="center">
 
+![Coding](https://github.com/deeppakhare/Achievements/blob/main/pixel-jeff-chill-mario-2023-2.gif)
 
 ![React](https://img.shields.io/badge/React.js-Developer-61DAFB?style=for-the-badge&logo=react&logoColor=black)
 ![JavaScript](https://img.shields.io/badge/JavaScript-ES6+-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
